@@ -7,13 +7,14 @@ Fullstack MVP for paid Hebrew group-chat roast reports.
 - Next.js app router frontend, RTL Hebrew UI.
 - Product landing page with generated placeholder branding/logo.
 - Upload flow for WhatsApp `.txt` and `.zip` exports.
-- Backend analyzer that parses WhatsApp exports, computes message stats, topics, quotes, years, member profiles, awards, and writes JSON reports.
+- Analyzer backend that parses WhatsApp exports, detects/accepts chat type, builds evidence packs, applies the `boys-group-chat-roast-analyzer` strategy, computes stats/topics/quotes/timeline/member profiles/awards, and writes JSON reports.
 - Payment flow:
   - Real Stripe Checkout when `STRIPE_SECRET_KEY` is configured.
   - Stripe webhook endpoint at `/api/stripe/webhook` to mark reports as paid.
   - Dev/mock checkout when Stripe is not configured.
 - Paid report route at `/reports/[id]` with per-report visual themes.
 - Motion layer adapted from `nexu-io/motion-anything` ideas: count-up, decrypted text, click-spark, restrained reveal animation, reduced-motion support.
+- Reusable analyzer skill included at `analyzer-skills/boys-group-chat-roast-analyzer/SKILL.md` and also installed locally as a Hermes skill.
 
 ## Run
 
